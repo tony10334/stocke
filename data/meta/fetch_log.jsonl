@@ -1015,3 +1015,20 @@
 {"ts": "2026-11-28T03:07:31+08:00", "etf": "00400A", "date": "2026-11-27", "mode": "catch_up", "status": "created", "posted_date": "2026-11-27", "path": "data/00400A/2026-11-27.json"}
 {"ts": "2026-11-28T03:07:34+08:00", "etf": "00401A", "date": "2026-11-27", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00401A/2026-11-27.json"}
 {"ts": "2026-11-28T03:07:36+08:00", "etf": "*", "date": "2026-11-28", "kind": "prices", "status": "ok", "summary": {"00981A": {"changed": 1, "has_end": false}, "00403A": {"changed": 1, "has_end": false}, "00405A": {"changed": 1, "has_end": false}, "00980A": {"changed": 1, "has_end": false}, "00985A": {"changed": 1, "has_end": false}, "00999A": {"changed": 1, "has_end": false}, "00400A": {"changed": 1, "has_end": false}, "00401A": {"changed": 1, "has_end": false}}}
+{"ts": "2026-12-01T06:49:58+08:00", "etf": "00981A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-11-30, 2026-12-01 not posted yet"}
+{"ts": "2026-12-01T06:50:04+08:00", "etf": "00403A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-11-30, 2026-12-01 not posted yet"}
+{"ts": "2026-12-01T06:50:05+08:00", "etf": "00405A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "page shows data date 2026-11-30, 2026-12-01 not posted yet (or holiday)"}
+{"ts": "2026-12-01T06:50:07+08:00", "etf": "00980A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-01T06:50:09+08:00", "etf": "00985A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-01T06:50:11+08:00", "etf": "00999A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-01T06:50:13+08:00", "etf": "00400A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "GetETFAssets preDate 2026/11/30 != 2026-12-01 (not posted yet or holiday)"}
+{"ts": "2026-12-01T06:50:14+08:00", "etf": "00401A", "date": "2026-12-01", "mode": "fetch", "status": "no_data", "reason": "no m12_pcf with data date 2026-12-01 (not posted yet or holiday)"}
+{"ts": "2026-12-01T06:50:17+08:00", "etf": "00981A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-12-01", "path": "data/00981A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:21+08:00", "etf": "00403A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-12-01", "path": "data/00403A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:23+08:00", "etf": "00405A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00405A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:27+08:00", "etf": "00980A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00980A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:29+08:00", "etf": "00985A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00985A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:30+08:00", "etf": "00999A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00999A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:32+08:00", "etf": "00400A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-11-30", "path": "data/00400A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:34+08:00", "etf": "00401A", "date": "2026-11-30", "mode": "catch_up", "status": "created", "posted_date": "2026-12-01", "path": "data/00401A/2026-11-30.json"}
+{"ts": "2026-12-01T06:50:35+08:00", "etf": "*", "date": "2026-12-01", "kind": "prices", "status": "error", "reason": "FetchError: STOCK_DAY 00980A 2026-12: not JSON"}
