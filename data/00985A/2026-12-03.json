@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "etf": "00985A",
+  "name": "主動野村台灣50",
+  "provider": "nomura",
+  "date": "2026-12-03",
+  "posted_date": "2026-12-03",
+  "fetched_at": "2026-12-03T19:54:59+08:00",
+  "source": "official",
+  "nav": 18.74,
+  "outstanding_units": 1480789000,
+  "aum": 27745039703,
+  "stock_value": 24071029940,
+  "non_stock_total": 3674009763,
+  "non_stock": {
+    "cash": 1185232041,
+    "margin": 410490194,
+    "receivables": 2236627917
+  },
+  "non_stock_items": [
+    {
+      "code": "CASH",
+      "name": "現金",
+      "amount": 1185232041
+    },
+    {
+      "code": "MARGIN",
+      "name": "保證金",
+      "amount": 410490194
+    },
+    {
+      "code": "APAR",
+      "name": "應收(付)證券款",
+      "amount": 2236627917
+    },
+    {
+      "code": "OTHER:申贖應付款",
+      "name": "申贖應付款",
+      "amount": -152457224
+    }
+  ],
+  "futures": [],
+  "holdings": [
+    {
+      "code": "2330",
+      "name": "台灣積體電路製造",
+      "shares": 1432000,
+      "amount": 3315532245,
+      "weight": 11.95
+    },
+    {
+      "code": "2383",
+      "name": "台光電子材料",
+      "shares": 236000,
+      "amount": 1084831052,
+      "weight": 3.91
+    },
+    {
+      "code": "2303",
+      "name": "聯華電子",
+      "shares": 10318000,
+      "amount": 976625398,
+      "weight": 3.52
+    },
+    {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "shares": 1659000,
+      "amount": 976625398,
+      "weight": 3.52
+    },
+    {
+      "code": "3037",
+      "name": "欣興電子",
+      "shares": 1180000,
+      "amount": 973850894,
+      "weight": 3.51
+    },
+    {
+      "code": "3036",
+      "name": "文曄科技",
+      "shares": 4791000,
+      "amount": 832351191,
+      "weight": 3.0
+    },
+    {
+      "code": "2059",
+      "name": "川湖科技",
+      "shares": 103000,
+      "amount": 790733632,
+      "weight": 2.85
+    },
+    {
+      "code": "6669",
+      "name": "緯穎科技服務",
+      "shares": 474036,
+      "amount": 776861112,
+      "weight": 2.8
+    },
+    {
+      "code": "2345",
+      "name": "智邦科技",
+      "shares": 441000,
+      "amount": 757439584,
+      "weight": 2.73
+    },
+    {
+      "code": "2327",
+      "name": "國巨",
+      "shares": 1834000,
+      "amount": 732469048,
+      "weight": 2.64
+    },
+    {
+      "code": "6442",
+      "name": "光紅建聖",
+      "shares": 606000,
+      "amount": 726920040,
+      "weight": 2.62
+    },
+    {
+      "code": "6531",
+      "name": "愛普科技",
+      "shares": 1212000,
+      "amount": 715822024,
+      "weight": 2.58
+    },
+    {
+      "code": "7769",
+      "name": "鴻勁精密",
+      "shares": 191000,
+      "amount": 685302481,
+      "weight": 2.47
+    },
+    {
+      "code": "3653",
+      "name": "健策精密工業",
+      "shares": 124000,
+      "amount": 671429961,
+      "weight": 2.42
+    },
+    {
+      "code": "2368",
+      "name": "金像電子（股）公司",
+      "shares": 643000,
+      "amount": 615939881,
+      "weight": 2.22
+    },
+    {
+      "code": "2376",
+      "name": "技嘉科技",
+      "shares": 2039000,
+      "amount": 552126290,
+      "weight": 1.99
+    },
+    {
+      "code": "2454",
+      "name": "聯發科技",
+      "shares": 132000,
+      "amount": 527155754,
+      "weight": 1.9
+    },
+    {
+      "code": "6488",
+      "name": "環球晶圓",
+      "shares": 856000,
+      "amount": 516057738,
+      "weight": 1.86
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐科技",
+      "shares": 165000,
+      "amount": 502185219,
+      "weight": 1.81
+    },
+    {
+      "code": "3008",
+      "name": "大立光電",
+      "shares": 105000,
+      "amount": 488312699,
+      "weight": 1.76
+    },
+    {
+      "code": "3665",
+      "name": "貿聯控股（BizLink Holding In",
+      "shares": 267000,
+      "amount": 477214683,
+      "weight": 1.72
+    },
+    {
+      "code": "1605",
+      "name": "華新麗華",
+      "shares": 15455000,
+      "amount": 468891171,
+      "weight": 1.69
+    },
+    {
+      "code": "2317",
+      "name": "鴻海精密工業",
+      "shares": 2047000,
+      "amount": 466116667,
+      "weight": 1.68
+    },
+    {
+      "code": "2308",
+      "name": "台達電子工業",
+      "shares": 348000,
+      "amount": 430048115,
+      "weight": 1.55
+    },
+    {
+      "code": "3081",
+      "name": "聯亞光電工業",
+      "shares": 226000,
+      "amount": 413401092,
+      "weight": 1.49
+    },
+    {
+      "code": "2603",
+      "name": "長榮海運",
+      "shares": 1321000,
+      "amount": 355136508,
+      "weight": 1.28
+    },
+    {
+      "code": "2609",
+      "name": "陽明海運",
+      "shares": 5889000,
+      "amount": 344038492,
+      "weight": 1.24
+    },
+    {
+      "code": "2610",
+      "name": "中華航空",
+      "shares": 15462000,
+      "amount": 335714980,
+      "weight": 1.21
+    },
+    {
+      "code": "2344",
+      "name": "華邦電子",
+      "shares": 2709000,
+      "amount": 324616965,
+      "weight": 1.17
+    },
+    {
+      "code": "3105",
+      "name": "穩懋半導體",
+      "shares": 479000,
+      "amount": 294097421,
+      "weight": 1.06
+    },
+    {
+      "code": "6285",
+      "name": "啟碁科技",
+      "shares": 1253000,
+      "amount": 277450397,
+      "weight": 1.0
+    },
+    {
+      "code": "7750",
+      "name": "新代科技",
+      "shares": 199000,
+      "amount": 277450397,
+      "weight": 1.0
+    },
+    {
+      "code": "6526",
+      "name": "達發科技",
+      "shares": 377000,
+      "amount": 274675893,
+      "weight": 0.99
+    },
+    {
+      "code": "2408",
+      "name": "南亞科技",
+      "shares": 726000,
+      "amount": 269126885,
+      "weight": 0.97
+    },
+    {
+      "code": "6446",
+      "name": "藥華醫藥",
+      "shares": 206000,
+      "amount": 266352381,
+      "weight": 0.96
+    },
+    {
+      "code": "3189",
+      "name": "景碩科技",
+      "shares": 361000,
+      "amount": 224734822,
+      "weight": 0.81
+    },
+    {
+      "code": "1101",
+      "name": "臺灣水泥",
+      "shares": 8879000,
+      "amount": 221960318,
+      "weight": 0.8
+    },
+    {
+      "code": "8996",
+      "name": "高力熱處理工業",
+      "shares": 160000,
+      "amount": 213636806,
+      "weight": 0.77
+    },
+    {
+      "code": "3661",
+      "name": "世芯電子",
+      "shares": 44000,
+      "amount": 185891766,
+      "weight": 0.67
+    },
+    {
+      "code": "1504",
+      "name": "東元電機",
+      "shares": 2177000,
+      "amount": 133176191,
+      "weight": 0.48
+    },
+    {
+      "code": "3231",
+      "name": "緯創資通",
+      "shares": 747000,
+      "amount": 124852679,
+      "weight": 0.45
+    },
+    {
+      "code": "2027",
+      "name": "大成不銹鋼工業",
+      "shares": 2615000,
+      "amount": 119303671,
+      "weight": 0.43
+    },
+    {
+      "code": "1216",
+      "name": "統一企業",
+      "shares": 1419000,
+      "amount": 108205655,
+      "weight": 0.39
+    },
+    {
+      "code": "8046",
+      "name": "南亞電路板",
+      "shares": 136000,
+      "amount": 108205655,
+      "weight": 0.39
+    },
+    {
+      "code": "4904",
+      "name": "遠傳電信",
+      "shares": 421000,
+      "amount": 44392064,
+      "weight": 0.16
+    },
+    {
+      "code": "2412",
+      "name": "中華電信",
+      "shares": 253000,
+      "amount": 41617560,
+      "weight": 0.15
+    },
+    {
+      "code": "1301",
+      "name": "台灣塑膠工業",
+      "shares": 403000,
+      "amount": 24970536,
+      "weight": 0.09
+    },
+    {
+      "code": "2377",
+      "name": "微星科技",
+      "shares": 186000,
+      "amount": 24970536,
+      "weight": 0.09
+    },
+    {
+      "code": "1402",
+      "name": "遠東新世紀",
+      "shares": 168000,
+      "amount": 5549008,
+      "weight": 0.02
+    },
+    {
+      "code": "3491",
+      "name": "昇達科技",
+      "shares": 1000,
+      "amount": 2774504,
+      "weight": 0.01
+    }
+  ],
+  "extra": {
+    "futures_notional": null,
+    "non_stock_detail": "ok",
+    "amount_basis": "weight_x_aum"
+  }
+}
