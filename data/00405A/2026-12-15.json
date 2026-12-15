@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "etf": "00405A",
+  "name": "主動富邦台灣龍耀",
+  "provider": "fubon",
+  "date": "2026-12-15",
+  "posted_date": "2026-12-15",
+  "fetched_at": "2026-12-15T18:22:27+08:00",
+  "source": "official",
+  "nav": 5.87,
+  "outstanding_units": 2835745000,
+  "aum": 16635069493,
+  "stock_value": 13441609180,
+  "non_stock_total": 3193460313,
+  "non_stock": {
+    "cash": 2531085445,
+    "redemption_payable": 253195009,
+    "receivables": 712767434
+  },
+  "non_stock_items": [
+    {
+      "code": "OTHER:保證金",
+      "name": "保證金",
+      "amount": 200000000
+    },
+    {
+      "code": "CASH",
+      "name": "現金",
+      "amount": 2531085445
+    },
+    {
+      "code": "REDEMPTION_PAYABLE",
+      "name": "應付受益權單位買回款",
+      "amount": 253195009
+    },
+    {
+      "code": "APAR",
+      "name": "應收(付)證券款",
+      "amount": 712767434
+    }
+  ],
+  "futures": [],
+  "holdings": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "shares": 769000,
+      "amount": 1538000000,
+      "weight": 9.2455
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "shares": 374000,
+      "amount": 1254770000,
+      "weight": 7.5429
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "shares": 780000,
+      "amount": 1236300000,
+      "weight": 7.4318
+    },
+    {
+      "code": "5274",
+      "name": "信驊",
+      "shares": 103300,
+      "amount": 1094980000,
+      "weight": 6.5823
+    },
+    {
+      "code": "6223",
+      "name": "旺矽",
+      "shares": 283000,
+      "amount": 1047100000,
+      "weight": 6.2945
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "shares": 665000,
+      "amount": 817950000,
+      "weight": 4.917
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "shares": 358000,
+      "amount": 789390000,
+      "weight": 4.7453
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "shares": 160000,
+      "amount": 768000000,
+      "weight": 4.6167
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "shares": 212000,
+      "amount": 752600000,
+      "weight": 4.5241
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "shares": 104000,
+      "amount": 624520000,
+      "weight": 3.7542
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "shares": 151000,
+      "amount": 617590000,
+      "weight": 3.7125
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "shares": 1030000,
+      "amount": 580920000,
+      "weight": 3.4921
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "shares": 1183000,
+      "amount": 570797500,
+      "weight": 3.4312
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "shares": 677000,
+      "amount": 421771000,
+      "weight": 2.5354
+    },
+    {
+      "code": "2059",
+      "name": "川湖",
+      "shares": 50000,
+      "amount": 277000000,
+      "weight": 1.6651
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "shares": 400000,
+      "amount": 251600000,
+      "weight": 1.5124
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "shares": 220000,
+      "amount": 242000000,
+      "weight": 1.4547
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "shares": 99139,
+      "amount": 135820430,
+      "weight": 0.8164
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "shares": 112000,
+      "amount": 135520000,
+      "weight": 0.8146
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "shares": 148000,
+      "amount": 99456000,
+      "weight": 0.5978
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "shares": 94000,
+      "amount": 86386000,
+      "weight": 0.5193
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "shares": 21000,
+      "amount": 30030000,
+      "weight": 0.1805
+    },
+    {
+      "code": "5347",
+      "name": "世界",
+      "shares": 211000,
+      "amount": 22366000,
+      "weight": 0.1344
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "shares": 100000,
+      "amount": 21150000,
+      "weight": 0.1271
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "shares": 42650,
+      "amount": 6440150,
+      "weight": 0.0387
+    },
+    {
+      "code": "3264",
+      "name": "欣銓",
+      "shares": 34000,
+      "amount": 4726000,
+      "weight": 0.0284
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "shares": 1000,
+      "amount": 3875000,
+      "weight": 0.0232
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "shares": 5000,
+      "amount": 3300000,
+      "weight": 0.0198
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "shares": 28000,
+      "amount": 2231600,
+      "weight": 0.0134
+    },
+    {
+      "code": "3491",
+      "name": "昇達科",
+      "shares": 1000,
+      "amount": 1430000,
+      "weight": 0.0085
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "shares": 5000,
+      "amount": 932500,
+      "weight": 0.0056
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "shares": 1000,
+      "amount": 922000,
+      "weight": 0.0055
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "shares": 1000,
+      "amount": 702000,
+      "weight": 0.0042
+    },
+    {
+      "code": "8150",
+      "name": "南茂",
+      "shares": 10000,
+      "amount": 599000,
+      "weight": 0.0036
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "shares": 2000,
+      "amount": 434000,
+      "weight": 0.0026
+    }
+  ],
+  "extra": {
+    "stock_weight_total": 80.8013,
+    "query_date": "2026-12-15",
+    "non_stock_detail": "ok"
+  }
+}
