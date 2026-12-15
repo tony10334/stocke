@@ -1309,6 +1309,26 @@
    "close": 10.28,
    "change": -0.93,
    "transactions": 8983
+  },
+  "2026-12-14": {
+   "volume": 25354664,
+   "value": 266720804,
+   "open": 10.54,
+   "high": 10.65,
+   "low": 10.38,
+   "close": 10.43,
+   "change": 0.15,
+   "transactions": 3605
+  },
+  "2026-12-15": {
+   "volume": 18698080,
+   "value": 190310346,
+   "open": 10.27,
+   "high": 10.42,
+   "low": 9.99,
+   "close": 10.07,
+   "change": -0.36,
+   "transactions": 4665
   }
  },
  "00401A": {
@@ -2621,6 +2641,26 @@
    "close": 10.68,
    "change": -0.55,
    "transactions": 3957
+  },
+  "2026-12-14": {
+   "volume": 7584490,
+   "value": 80701169,
+   "open": 10.63,
+   "high": 10.74,
+   "low": 10.52,
+   "close": 10.53,
+   "change": 0.0,
+   "transactions": 1369
+  },
+  "2026-12-15": {
+   "volume": 6665175,
+   "value": 68930843,
+   "open": 10.35,
+   "high": 10.48,
+   "low": 10.23,
+   "close": 10.27,
+   "change": -0.26,
+   "transactions": 1582
   }
  },
  "00403A": {
@@ -3933,6 +3973,26 @@
    "close": 7.37,
    "change": -0.59,
    "transactions": 30157
+  },
+  "2026-12-14": {
+   "volume": 125099730,
+   "value": 940157162,
+   "open": 7.5,
+   "high": 7.63,
+   "low": 7.43,
+   "close": 7.44,
+   "change": 0.07,
+   "transactions": 11572
+  },
+  "2026-12-15": {
+   "volume": 83528735,
+   "value": 607688208,
+   "open": 7.36,
+   "high": 7.45,
+   "low": 7.17,
+   "close": 7.24,
+   "change": -0.2,
+   "transactions": 15034
   }
  },
  "00405A": {
@@ -5185,6 +5245,26 @@
    "close": 5.92,
    "change": -0.53,
    "transactions": 8426
+  },
+  "2026-12-14": {
+   "volume": 27490757,
+   "value": 166618681,
+   "open": 6.04,
+   "high": 6.12,
+   "low": 5.98,
+   "close": 6.06,
+   "change": 0.14,
+   "transactions": 2717
+  },
+  "2026-12-15": {
+   "volume": 35295560,
+   "value": 208476730,
+   "open": 5.96,
+   "high": 6.04,
+   "low": 5.81,
+   "close": 5.86,
+   "change": -0.2,
+   "transactions": 4278
   }
  },
  "00980A": {
@@ -6497,6 +6577,26 @@
    "close": 16.44,
    "change": -1.43,
    "transactions": 4088
+  },
+  "2026-12-14": {
+   "volume": 10333389,
+   "value": 172929058,
+   "open": 16.73,
+   "high": 16.98,
+   "low": 16.43,
+   "close": 16.51,
+   "change": 0.07,
+   "transactions": 2721
+  },
+  "2026-12-15": {
+   "volume": 8518717,
+   "value": 136509247,
+   "open": 16.15,
+   "high": 16.46,
+   "low": 15.78,
+   "close": 15.94,
+   "change": -0.57,
+   "transactions": 4746
   }
  },
  "00981A": {
@@ -7809,6 +7909,26 @@
    "close": 19.65,
    "change": -1.93,
    "transactions": 116281
+  },
+  "2026-12-14": {
+   "volume": 223144555,
+   "value": 4498727621,
+   "open": 20.12,
+   "high": 20.45,
+   "low": 19.86,
+   "close": 19.98,
+   "change": 0.33,
+   "transactions": 39593
+  },
+  "2026-12-15": {
+   "volume": 215142081,
+   "value": 4183962175,
+   "open": 19.56,
+   "high": 19.92,
+   "low": 19.09,
+   "close": 19.3,
+   "change": -0.68,
+   "transactions": 53761
   }
  },
  "00985A": {
@@ -9121,6 +9241,26 @@
    "close": 15.89,
    "change": -1.23,
    "transactions": 6896
+  },
+  "2026-12-14": {
+   "volume": 11064119,
+   "value": 179449006,
+   "open": 16.23,
+   "high": 16.42,
+   "low": 15.99,
+   "close": 16.02,
+   "change": 0.13,
+   "transactions": 2692
+  },
+  "2026-12-15": {
+   "volume": 7852662,
+   "value": 122489731,
+   "open": 15.83,
+   "high": 16.01,
+   "low": 15.34,
+   "close": 15.55,
+   "change": -0.47,
+   "transactions": 3764
   }
  },
  "00999A": {
@@ -10433,6 +10573,26 @@
    "close": 7.96,
    "change": -0.55,
    "transactions": 2398
+  },
+  "2026-12-14": {
+   "volume": 4383990,
+   "value": 35479999,
+   "open": 8.09,
+   "high": 8.17,
+   "low": 8.0,
+   "close": 8.04,
+   "change": 0.08,
+   "transactions": 785
+  },
+  "2026-12-15": {
+   "volume": 3997032,
+   "value": 31393896,
+   "open": 7.95,
+   "high": 7.99,
+   "low": 7.75,
+   "close": 7.77,
+   "change": -0.27,
+   "transactions": 1688
   }
  }
 }
