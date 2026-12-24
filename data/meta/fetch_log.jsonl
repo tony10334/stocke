@@ -1319,3 +1319,22 @@
 {"ts": "2026-12-24T00:48:52+08:00", "etf": "00400A", "date": "2026-12-22", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-24T00:48:53+08:00", "etf": "00400A", "date": "2026-12-21", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-24T00:48:53+08:00", "etf": "*", "date": "2026-12-24", "kind": "prices", "status": "ok", "summary": {"00981A": {"changed": 1, "has_end": false}, "00403A": {"changed": 1, "has_end": false}, "00405A": {"changed": 1, "has_end": false}, "00980A": {"changed": 1, "has_end": false}, "00985A": {"changed": 1, "has_end": false}, "00999A": {"changed": 1, "has_end": false}, "00400A": {"changed": 1, "has_end": false}, "00401A": {"changed": 1, "has_end": false}}}
+{"ts": "2026-12-25T00:43:19+08:00", "etf": "00981A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-12-24, 2026-12-25 not posted yet"}
+{"ts": "2026-12-25T00:43:24+08:00", "etf": "00403A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-12-24, 2026-12-25 not posted yet"}
+{"ts": "2026-12-25T00:43:26+08:00", "etf": "00405A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "page shows data date 2026-12-24, 2026-12-25 not posted yet (or holiday)"}
+{"ts": "2026-12-25T00:43:27+08:00", "etf": "00980A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-25T00:43:29+08:00", "etf": "00985A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-25T00:43:31+08:00", "etf": "00999A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-25T00:43:33+08:00", "etf": "00400A", "date": "2026-12-25", "mode": "fetch", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-25T00:43:33+08:00", "etf": "00401A", "date": "2026-12-25", "mode": "fetch", "status": "no_data", "reason": "no m12_pcf with data date 2026-12-25 (not posted yet or holiday)"}
+{"ts": "2026-12-25T00:43:37+08:00", "etf": "00981A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-28", "path": "data/00981A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:40+08:00", "etf": "00403A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-28", "path": "data/00403A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:43+08:00", "etf": "00405A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-24", "path": "data/00405A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:46+08:00", "etf": "00980A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-24", "path": "data/00980A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:48+08:00", "etf": "00985A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-24", "path": "data/00985A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:50+08:00", "etf": "00999A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-24", "path": "data/00999A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:52+08:00", "etf": "00400A", "date": "2026-12-24", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-25T00:43:52+08:00", "etf": "00401A", "date": "2026-12-24", "mode": "catch_up", "status": "created", "posted_date": "2026-12-28", "path": "data/00401A/2026-12-24.json"}
+{"ts": "2026-12-25T00:43:54+08:00", "etf": "00400A", "date": "2026-12-23", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-25T00:43:54+08:00", "etf": "00400A", "date": "2026-12-22", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-25T00:43:54+08:00", "etf": "*", "date": "2026-12-25", "kind": "prices", "status": "ok", "summary": {"00981A": {"changed": 1, "has_end": false}, "00403A": {"changed": 1, "has_end": false}, "00405A": {"changed": 1, "has_end": false}, "00980A": {"changed": 1, "has_end": false}, "00985A": {"changed": 1, "has_end": false}, "00999A": {"changed": 1, "has_end": false}, "00400A": {"changed": 1, "has_end": false}, "00401A": {"changed": 1, "has_end": false}}}
