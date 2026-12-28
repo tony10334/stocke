@@ -1364,3 +1364,22 @@
 {"ts": "2026-12-29T04:15:59+08:00", "etf": "00401A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "no m12_pcf with data date 2026-12-25 (not posted yet or holiday)"}
 {"ts": "2026-12-29T04:16:01+08:00", "etf": "00400A", "date": "2026-12-24", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
 {"ts": "2026-12-29T04:16:01+08:00", "etf": "*", "date": "2026-12-29", "kind": "prices", "status": "error", "reason": "HTTPError: HTTP Error 307: Temporary Redirect"}
+{"ts": "2026-12-29T07:03:43+08:00", "etf": "00981A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-12-28, 2026-12-29 not posted yet"}
+{"ts": "2026-12-29T07:03:51+08:00", "etf": "00403A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "latest PCF data date is 2026-12-28, 2026-12-29 not posted yet"}
+{"ts": "2026-12-29T07:03:51+08:00", "etf": "00405A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "page shows data date 2026-12-28, 2026-12-29 not posted yet (or holiday)"}
+{"ts": "2026-12-29T07:03:54+08:00", "etf": "00980A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:03:57+08:00", "etf": "00985A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:03:58+08:00", "etf": "00999A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:04:00+08:00", "etf": "00400A", "date": "2026-12-29", "mode": "fetch", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-29T07:04:01+08:00", "etf": "00401A", "date": "2026-12-29", "mode": "fetch", "status": "no_data", "reason": "no m12_pcf with data date 2026-12-29 (not posted yet or holiday)"}
+{"ts": "2026-12-29T07:04:06+08:00", "etf": "00400A", "date": "2026-12-28", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-29T07:04:06+08:00", "etf": "00981A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "no PCF with data date 2026-12-25 (holiday?)"}
+{"ts": "2026-12-29T07:04:09+08:00", "etf": "00403A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "no PCF with data date 2026-12-25 (holiday?)"}
+{"ts": "2026-12-29T07:04:15+08:00", "etf": "00405A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "page shows data date 2026-12-24, 2026-12-25 not posted yet (or holiday)"}
+{"ts": "2026-12-29T07:04:17+08:00", "etf": "00980A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:04:18+08:00", "etf": "00985A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:04:21+08:00", "etf": "00999A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "GetFundAssets: 此搜尋條件尚無相關資料"}
+{"ts": "2026-12-29T07:04:23+08:00", "etf": "00400A", "date": "2026-12-25", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-29T07:04:23+08:00", "etf": "00401A", "date": "2026-12-25", "mode": "catch_up", "status": "no_data", "reason": "no m12_pcf with data date 2026-12-25 (not posted yet or holiday)"}
+{"ts": "2026-12-29T07:04:26+08:00", "etf": "00400A", "date": "2026-12-24", "mode": "catch_up", "status": "error", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"ts": "2026-12-29T07:04:26+08:00", "etf": "*", "date": "2026-12-29", "kind": "prices", "status": "ok", "summary": {"00981A": {"changed": 1, "has_end": false}, "00403A": {"changed": 1, "has_end": false}, "00405A": {"changed": 1, "has_end": false}, "00980A": {"changed": 1, "has_end": false}, "00985A": {"changed": 1, "has_end": false}, "00999A": {"changed": 1, "has_end": false}, "00400A": {"changed": 1, "has_end": false}, "00401A": {"changed": 1, "has_end": false}}}

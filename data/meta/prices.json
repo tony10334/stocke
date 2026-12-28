@@ -1399,6 +1399,16 @@
    "close": 10.31,
    "change": 0.3,
    "transactions": 2484
+  },
+  "2026-12-28": {
+   "volume": 19200993,
+   "value": 195423201,
+   "open": 10.27,
+   "high": 10.4,
+   "low": 9.88,
+   "close": 10.26,
+   "change": -0.05,
+   "transactions": 3385
   }
  },
  "00401A": {
@@ -2801,6 +2811,16 @@
    "close": 10.85,
    "change": 0.21,
    "transactions": 696
+  },
+  "2026-12-28": {
+   "volume": 4080244,
+   "value": 43776435,
+   "open": 10.8,
+   "high": 10.88,
+   "low": 10.57,
+   "close": 10.74,
+   "change": -0.11,
+   "transactions": 974
   }
  },
  "00403A": {
@@ -4203,6 +4223,16 @@
    "close": 7.36,
    "change": 0.25,
    "transactions": 8782
+  },
+  "2026-12-28": {
+   "volume": 70826704,
+   "value": 516412255,
+   "open": 7.25,
+   "high": 7.43,
+   "low": 7.1,
+   "close": 7.29,
+   "change": -0.07,
+   "transactions": 9802
   }
  },
  "00405A": {
@@ -5545,6 +5575,16 @@
    "close": 5.95,
    "change": 0.16,
    "transactions": 2202
+  },
+  "2026-12-28": {
+   "volume": 24895739,
+   "value": 146349865,
+   "open": 5.92,
+   "high": 5.99,
+   "low": 5.7,
+   "close": 5.9,
+   "change": -0.05,
+   "transactions": 2399
   }
  },
  "00980A": {
@@ -6947,6 +6987,16 @@
    "close": 16.22,
    "change": 0.44,
    "transactions": 1042
+  },
+  "2026-12-28": {
+   "volume": 4561672,
+   "value": 73346462,
+   "open": 16.25,
+   "high": 16.4,
+   "low": 15.63,
+   "close": 16.17,
+   "change": -0.05,
+   "transactions": 1571
   }
  },
  "00981A": {
@@ -8349,6 +8399,16 @@
    "close": 19.5,
    "change": 0.85,
    "transactions": 30365
+  },
+  "2026-12-28": {
+   "volume": 130339072,
+   "value": 2512702254,
+   "open": 19.38,
+   "high": 19.7,
+   "low": 18.7,
+   "close": 19.37,
+   "change": -0.13,
+   "transactions": 31229
   }
  },
  "00985A": {
@@ -9751,6 +9811,16 @@
    "close": 16.42,
    "change": 0.42,
    "transactions": 1848
+  },
+  "2026-12-28": {
+   "volume": 8727384,
+   "value": 142342958,
+   "open": 16.36,
+   "high": 16.55,
+   "low": 15.85,
+   "close": 16.34,
+   "change": -0.08,
+   "transactions": 2520
   }
  },
  "00999A": {
@@ -11153,6 +11223,16 @@
    "close": 7.9,
    "change": 0.19,
    "transactions": 686
+  },
+  "2026-12-28": {
+   "volume": 3061858,
+   "value": 24024859,
+   "open": 7.89,
+   "high": 7.98,
+   "low": 7.66,
+   "close": 7.86,
+   "change": -0.04,
+   "transactions": 818
   }
  }
 }
